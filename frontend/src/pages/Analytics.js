@@ -33,7 +33,8 @@ import {
   BookOpen,
   Heart,
   Lightbulb,
-  Moon
+  Moon,
+  Archive
 } from 'lucide-react';
 
 const Analytics = () => {
