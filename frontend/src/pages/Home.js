@@ -101,7 +101,7 @@ const Home = () => {
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-sm font-medium text-muted-foreground">Upcoming Events</p>
-                <p className="text-3xl font-bold">{mockStats.upcomingEvents}</p>
+                <p className="text-3xl font-bold">{userData.stats.upcomingEvents}</p>
                 <p className="text-xs text-muted-foreground mt-2">Events this week</p>
               </div>
               <div className="w-12 h-12 bg-purple-500 rounded-xl flex items-center justify-center">
