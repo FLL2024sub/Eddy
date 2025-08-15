@@ -247,6 +247,7 @@ const Timers = () => {
     };
 
     setTimers(prev => [...prev, timer]);
+    addTimer(timer); // Save to user context
     toast({
       title: "Timer Created",
       description: `${timer.name} is ready to start!`,
