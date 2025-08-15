@@ -30,6 +30,7 @@ const Layout = ({ children }) => {
     { path: '/habits', icon: Target, label: 'Habits' },
     { path: '/notes', icon: FileText, label: 'Notes' },
     { path: '/analytics', icon: BarChart3, label: 'Analytics' },
+    { path: '/profile', icon: User, label: 'Profile' },
     { path: '/settings', icon: Settings, label: 'Settings' },
   ];
 
