@@ -71,7 +71,7 @@ const Home = () => {
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-sm font-medium text-muted-foreground">Focus Sessions</p>
-                <p className="text-3xl font-bold">{mockStats.pomodoroSessions}</p>
+                <p className="text-3xl font-bold">{userData.stats.pomodoroSessions}</p>
                 <p className="text-xs text-muted-foreground mt-2">Pomodoro sessions today</p>
               </div>
               <div className="w-12 h-12 bg-red-500 rounded-xl flex items-center justify-center">
