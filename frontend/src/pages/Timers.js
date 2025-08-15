@@ -355,7 +355,7 @@ const Timers = () => {
                       <SelectItem value="stopwatch">Stopwatch</SelectItem>
                       <SelectItem value="custom">Custom Duration</SelectItem>
                     </SelectContent>
-                  </SelectTrigger>
+                  </Select>
                 </div>
                 {newTimer.type === 'countdown' && (
                   <div>
