@@ -9,6 +9,10 @@ import Timers from "./pages/Timers";
 import Calendar from "./pages/Calendar";
 import Tasks from "./pages/Tasks";
 import Settings from "./pages/Settings";
+import Focus from "./pages/Focus";
+import Habits from "./pages/Habits";
+import Notes from "./pages/Notes";
+import Analytics from "./pages/Analytics";
 import { Toaster } from "./components/ui/toaster";
 
 function App() {
