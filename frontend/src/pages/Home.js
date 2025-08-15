@@ -55,7 +55,7 @@ const Home = () => {
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-sm font-medium text-muted-foreground">Tasks Progress</p>
-                <p className="text-3xl font-bold">{mockStats.tasksCompleted}/{mockStats.tasksTotal}</p>
+                <p className="text-3xl font-bold">{userData.stats.tasksCompleted}/{userData.stats.tasksTotal}</p>
                 <Progress value={completionRate} className="mt-3 h-2" />
                 <p className="text-xs text-muted-foreground mt-2">{completionRate}% complete</p>
               </div>
