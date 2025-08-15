@@ -53,13 +53,14 @@ const Layout = ({ children }) => {
 
           {/* Navigation */}
           <nav className="mt-4">
-            <div className="flex space-x-1">
+            <div className="flex flex-wrap gap-1">
               {navItems.map(({ path, icon: Icon, label }) => {
                 const isActive = location.pathname === path;
                 return (
                   <Link key={path} to={path}>
                     <Button
                       variant={isActive ? "default" : "ghost"}
+                      size="sm"
                       className={`flex items-center space-x-2 transition-all duration-200 ${
                         isActive 
                           ? 'bg-primary text-primary-foreground shadow-md' 
@@ -67,7 +68,7 @@ const Layout = ({ children }) => {
                       }`}
                     >
                       <Icon className="h-4 w-4" />
-                      <span className="hidden sm:inline">{label}</span>
+                      <span className="hidden sm:inline text-sm">{label}</span>
                     </Button>
                   </Link>
                 );
