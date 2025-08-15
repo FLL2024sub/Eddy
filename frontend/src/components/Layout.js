@@ -13,7 +13,8 @@ import {
   Brain,
   Target,
   FileText,
-  BarChart3
+  BarChart3,
+  User
 } from 'lucide-react';
 
 const Layout = ({ children }) => {
