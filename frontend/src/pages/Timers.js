@@ -29,6 +29,7 @@ import {
   Settings
 } from 'lucide-react';
 import { mockTimers } from '../data/mockData';
+import { useUser } from '../contexts/UserContext';
 import { useToast } from '../hooks/use-toast';
 
 const Timers = () => {
