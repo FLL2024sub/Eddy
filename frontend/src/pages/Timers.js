@@ -33,7 +33,8 @@ import { useUser } from '../contexts/UserContext';
 import { useToast } from '../hooks/use-toast';
 
 const Timers = () => {
-  const [timers, setTimers] = useState(mockTimers);
+  const { userData, addTimer, updateTimer, deleteTimer } = useUser();
+  const [timers, setTimers] = useState(userData.timers);
   const [activeTimers, setActiveTimers] = useState(new Set());
   const [soundEnabled, setSoundEnabled] = useState(true);
   const [volume, setVolume] = useState([0.5]);
