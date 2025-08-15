@@ -33,7 +33,7 @@ import { useUser } from '../contexts/UserContext';
 import { useToast } from '../hooks/use-toast';
 
 const Timers = () => {
-  const { userData, addTimer, updateTimer, deleteTimer } = useUser();
+  const { userData, addTimer, updateTimer, deleteTimer: removeTimer } = useUser();
   const [timers, setTimers] = useState(userData.timers);
   const [activeTimers, setActiveTimers] = useState(new Set());
   const [soundEnabled, setSoundEnabled] = useState(true);
