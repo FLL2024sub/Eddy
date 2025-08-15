@@ -86,7 +86,7 @@ const Home = () => {
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-sm font-medium text-muted-foreground">Focus Time</p>
-                <p className="text-3xl font-bold">{Math.floor(mockStats.totalFocusTime / 3600)}h</p>
+                <p className="text-3xl font-bold">{Math.floor(userData.stats.totalFocusTime / 3600)}h</p>
                 <p className="text-xs text-muted-foreground mt-2">Total focus time today</p>
               </div>
               <div className="w-12 h-12 bg-green-500 rounded-xl flex items-center justify-center">
