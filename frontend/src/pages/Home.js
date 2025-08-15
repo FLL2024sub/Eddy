@@ -12,7 +12,11 @@ import {
   Clock,
   Target,
   CalendarDays,
-  AlertCircle
+  AlertCircle,
+  Brain,
+  FileText,
+  BarChart3,
+  Zap
 } from 'lucide-react';
 import { mockStats, mockTasks, mockEvents } from '../data/mockData';
 
