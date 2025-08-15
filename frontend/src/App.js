@@ -48,32 +48,3 @@ function App() {
 }
 
 export default App;
-
-function App() {
-  return (
-    <div className="App">
-      <ThemeProvider>
-        <SettingsProvider>
-          <BrowserRouter>
-            <Layout>
-              <Routes>
-                <Route path="/" element={<Home />} />
-                <Route path="/timers" element={<Timers />} />
-                <Route path="/focus" element={<Focus />} />
-                <Route path="/calendar" element={<Calendar />} />
-                <Route path="/tasks" element={<Tasks />} />
-                <Route path="/habits" element={<Habits />} />
-                <Route path="/notes" element={<Notes />} />
-                <Route path="/analytics" element={<Analytics />} />
-                <Route path="/settings" element={<Settings />} />
-              </Routes>
-            </Layout>
-            <Toaster />
-          </BrowserRouter>
-        </SettingsProvider>
-      </ThemeProvider>
-    </div>
-  );
-}
-
-export default App;
