@@ -276,6 +276,7 @@ const Timers = () => {
     };
 
     setTimers(prev => [...prev, timer]);
+    addTimer(timer); // Save to user context
     setNewTimer({ name: '', type: 'pomodoro', duration: 25, customMinutes: 25, customSeconds: 0 });
     setIsCreateDialogOpen(false);
     
