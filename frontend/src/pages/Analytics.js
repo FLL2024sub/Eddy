@@ -32,7 +32,8 @@ import {
   Coffee,
   BookOpen,
   Heart,
-  Lightbulb
+  Lightbulb,
+  Moon
 } from 'lucide-react';
 
 const Analytics = () => {
