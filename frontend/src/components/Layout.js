@@ -9,7 +9,11 @@ import {
   CheckSquare, 
   Settings,
   Moon,
-  Sun
+  Sun,
+  Brain,
+  Target,
+  FileText,
+  BarChart3
 } from 'lucide-react';
 
 const Layout = ({ children }) => {
