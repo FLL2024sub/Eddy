@@ -33,27 +33,27 @@ const Layout = ({ children }) => {
   ];
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen bg-background">
       {/* Header */}
-      <header className="border-b border-border bg-card/50 backdrop-blur-sm sticky top-0 z-50">
-        <div className="container mx-auto px-4 py-4">
+      <header className="border-b bg-card/80 backdrop-blur-sm sticky top-0 z-50 shadow-sm">
+        <div className="container mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
-            <Link to="/" className="text-2xl font-bold text-primary hover:text-primary/80 transition-colors">
+            <Link to="/" className="text-2xl font-bold bg-gradient-to-r from-primary to-primary/70 bg-clip-text text-transparent hover:scale-105 transition-transform duration-200">
               ProductivityHub
             </Link>
             <Button
               variant="ghost"
               size="icon" 
               onClick={toggleTheme}
-              className="hover:bg-accent"
+              className="hover:bg-accent rounded-full"
             >
               {theme === 'dark' ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
             </Button>
           </div>
 
           {/* Navigation */}
-          <nav className="mt-4">
-            <div className="flex flex-wrap gap-1">
+          <nav className="mt-6">
+            <div className="flex flex-wrap gap-2">
               {navItems.map(({ path, icon: Icon, label }) => {
                 const isActive = location.pathname === path;
                 return (
@@ -61,14 +61,14 @@ const Layout = ({ children }) => {
                     <Button
                       variant={isActive ? "default" : "ghost"}
                       size="sm"
-                      className={`flex items-center space-x-2 transition-all duration-200 ${
+                      className={`flex items-center space-x-2 transition-all duration-200 rounded-full px-4 ${
                         isActive 
-                          ? 'bg-primary text-primary-foreground shadow-md' 
-                          : 'hover:bg-accent hover:text-accent-foreground'
+                          ? 'bg-primary text-primary-foreground shadow-lg scale-105' 
+                          : 'hover:bg-accent hover:text-accent-foreground hover:scale-105'
                       }`}
                     >
                       <Icon className="h-4 w-4" />
-                      <span className="hidden sm:inline text-sm">{label}</span>
+                      <span className="hidden sm:inline text-sm font-medium">{label}</span>
                     </Button>
                   </Link>
                 );
@@ -79,7 +79,7 @@ const Layout = ({ children }) => {
       </header>
 
       {/* Main Content */}
-      <main className="container mx-auto px-4 py-8">
+      <main className="container mx-auto px-6 py-8">
         {children}
       </main>
     </div>
