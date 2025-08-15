@@ -227,6 +227,7 @@ const Timers = () => {
 
   const deleteTimer = (id) => {
     setTimers(prev => prev.filter(timer => timer.id !== id));
+    removeTimer(id); // Remove from user context
     setActiveTimers(prev => {
       const newSet = new Set(prev);
       newSet.delete(id);
