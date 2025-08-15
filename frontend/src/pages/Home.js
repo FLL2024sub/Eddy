@@ -102,23 +102,41 @@ const Home = () => {
           <CardDescription>Jump into your most used features</CardDescription>
         </CardHeader>
         <CardContent>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
             <Link to="/timers">
               <Button className="w-full h-20 flex flex-col space-y-2 hover:scale-105 transition-transform duration-200">
                 <Timer className="h-6 w-6" />
-                <span>Start Timer</span>
+                <span className="text-xs">Start Timer</span>
+              </Button>
+            </Link>
+            <Link to="/focus">
+              <Button className="w-full h-20 flex flex-col space-y-2 hover:scale-105 transition-transform duration-200" variant="outline">
+                <Brain className="h-6 w-6" />
+                <span className="text-xs">Focus Mode</span>
               </Button>
             </Link>
             <Link to="/tasks">
               <Button className="w-full h-20 flex flex-col space-y-2 hover:scale-105 transition-transform duration-200" variant="outline">
                 <CheckSquare className="h-6 w-6" />
-                <span>Add Task</span>
+                <span className="text-xs">Add Task</span>
               </Button>
             </Link>
-            <Link to="/calendar">
+            <Link to="/habits">
               <Button className="w-full h-20 flex flex-col space-y-2 hover:scale-105 transition-transform duration-200" variant="outline">
-                <Calendar className="h-6 w-6" />
-                <span>View Calendar</span>
+                <Target className="h-6 w-6" />
+                <span className="text-xs">Track Habits</span>
+              </Button>
+            </Link>
+            <Link to="/notes">
+              <Button className="w-full h-20 flex flex-col space-y-2 hover:scale-105 transition-transform duration-200" variant="outline">
+                <FileText className="h-6 w-6" />
+                <span className="text-xs">Quick Note</span>
+              </Button>
+            </Link>
+            <Link to="/analytics">
+              <Button className="w-full h-20 flex flex-col space-y-2 hover:scale-105 transition-transform duration-200" variant="outline">
+                <BarChart3 className="h-6 w-6" />
+                <span className="text-xs">View Stats</span>
               </Button>
             </Link>
           </div>
