@@ -23,8 +23,12 @@ const Layout = ({ children }) => {
   const navItems = [
     { path: '/', icon: Home, label: 'Home' },
     { path: '/timers', icon: Timer, label: 'Timers' },
+    { path: '/focus', icon: Brain, label: 'Focus' },
     { path: '/calendar', icon: Calendar, label: 'Calendar' },
     { path: '/tasks', icon: CheckSquare, label: 'Tasks' },
+    { path: '/habits', icon: Target, label: 'Habits' },
+    { path: '/notes', icon: FileText, label: 'Notes' },
+    { path: '/analytics', icon: BarChart3, label: 'Analytics' },
     { path: '/settings', icon: Settings, label: 'Settings' },
   ];
 
