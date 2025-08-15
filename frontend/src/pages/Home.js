@@ -21,16 +21,20 @@ import {
 import { useUser } from '../contexts/UserContext';
 
 const Home = () => {
-  const todayTasks = mockTasks.filter(task => 
+  const { userData } = useUser();
+  
+  const todayTasks = userData.tasks.filter(task => 
     !task.completed && 
     new Date(task.dueDate).toDateString() === new Date().toDateString()
   );
 
-  const upcomingEvents = mockEvents.filter(event => 
+  const upcomingEvents = userData.events.filter(event => 
     new Date(event.start) > new Date()
   ).slice(0, 3);
 
-  const completionRate = Math.round((mockStats.tasksCompleted / mockStats.tasksTotal) * 100);
+  const completionRate = userData.stats.tasksTotal > 0 
+    ? Math.round((userData.stats.tasksCompleted / userData.stats.tasksTotal) * 100)
+    : 0;
 
   return (
     <div className="space-y-8 animate-in fade-in-50 duration-500">
